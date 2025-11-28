@@ -1,0 +1,12 @@
+//Rutas asignadas ya con las rutas de las carpetas y asignado con nombre de grupos respectivo
+
+
+ r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES GENERALES": "REPORTES VIÑA VIEJA",
+ r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES DE COBRANZAS": "Comité de Cobranza",
+ r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES DE DESPACHO": "Viña Vieja",
+
+ carpetas_y_grupos = {
+    r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES GENERALES": "REPORTES GENERALES",
+    r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES DE COBRANZAS": "Comité de Cobranza",
+    r"C:\Users\OS\OneDrive - AGRICOLA VIñA VIEJA VIñA STA ISABEL SAC\Escritorio\ARCHIVOS GRUPOS\REPORTES DE DESPACHO": "Viña Vieja",
+}
